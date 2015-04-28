@@ -8,5 +8,7 @@
 * EventDispatcher
 * Page conceito
 * Convenções
+* os Datatypes
+* sistema de crud automatico
 
 
